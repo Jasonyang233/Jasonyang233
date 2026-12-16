@@ -26,4 +26,4 @@ React · Express · TypeScript · PostgreSQL · Cloudflare R2 · OpenAI · [Demo
 TypeScript · React · Node.js / Express · PostgreSQL · Python · Git · Linux / WSL
 
 ## Contact
-[LinkedIn](your-link) · zishi.yang@mail.utoronto.ca
+[LinkedIn](https://www.linkedin.com/in/zishi-yang-61b8b7337/) · zishi.yang@mail.utoronto.ca
